@@ -241,68 +241,67 @@ body{
 @media screen and (max-width: 768px){
 
     body{
-        padding:20px;
+        padding:15px;
     }
 
     .card{
-
         width:100%;
-
-        padding:30px 20px;
+        padding:25px 18px;
     }
 
+    /* Tiêu đề đầu */
     .top-title{
-        font-size:20px;
+        font-size:18px;
+        letter-spacing:2px;
     }
 
+    /* Dòng mời */
     .sub-title{
-        font-size:22px;
+        font-size:20px;
+        line-height:1.5;
     }
 
+    /* Tiêu đề chính */
     .main-title{
-
-        font-size:50px;
-
+        font-size:42px;
         line-height:1.2;
+        margin-bottom:20px;
     }
 
+    /* Người được mời */
     .guest{
-
-        font-size:22px;
+        font-size:20px;
+        line-height:1.5;
     }
 
+    /* Nội dung */
     .content{
-
-        font-size:20px;
-
-        line-height:1.7;
-    }
-
-    .info{
-
-        font-size:20px;
-
+        font-size:18px;
         line-height:1.8;
     }
 
-    .footer{
-
-        font-size:20px;
+    /* Thời gian địa điểm */
+    .info{
+        font-size:18px;
+        line-height:1.8;
     }
 
+    /* Nút maps */
     .map-button{
-
         width:100%;
-
-        font-size:20px;
-
-        padding:15px 10px;
-
+        font-size:18px;
+        padding:14px 10px;
         box-sizing:border-box;
     }
 
-    .lotus{
+    /* Footer */
+    .footer{
+        font-size:18px;
+        line-height:1.6;
+    }
 
-        width:80px;
+    /* Hoa sen */
+    .lotus{
+        width:70px;
     }
 }
